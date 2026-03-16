@@ -1,0 +1,101 @@
+/* GLOBAL STYLE */
+
+body{
+    background:#f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar{
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* CARDS */
+
+.card{
+    border-radius:12px;
+    box-shadow:0px 6px 18px rgba(0,0,0,0.1);
+    border:none;
+}
+
+/* BUTTONS */
+
+.btn-primary{
+    background:#007bff;
+    border:none;
+    border-radius:8px;
+}
+
+.btn-primary:hover{
+    background:#0056b3;
+}
+
+/* INPUT FIELDS */
+
+input, textarea{
+    border-radius:8px !important;
+}
+
+/* LOGIN & SIGNUP PAGE */
+
+.auth-container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.auth-card{
+    width:400px;
+    padding:30px;
+}
+
+/* DASHBOARD */
+
+.dashboard-title{
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.info-box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.08);
+}
+
+/* RESULT PAGE */
+
+.result-title{
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.result-list li{
+    font-size:18px;
+    margin-bottom:8px;
+}
+
+/* CHART AREA */
+
+#careerChart{
+    margin-top:20px;
+}
+
+/* LINKS */
+
+a{
+    text-decoration:none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+    .auth-card{
+        width:90%;
+    }
+
+}

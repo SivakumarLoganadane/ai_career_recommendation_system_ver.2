@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>AI Career Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+<div class="container">
+<span class="navbar-brand">EduPath AI</span>
+</div>
+</nav>
+
+<div class="container mt-5">
+
+<div class="row">
+
+<!-- LEFT PANEL -->
+<div class="col-md-4">
+
+<div class="card p-3">
+
+<h4>Enter Interests</h4>
+
+<form action="/recommend" method="POST">
+
+<label>Describe your interests</label>
+<textarea name="interest" class="form-control"></textarea>
+
+<br>
+
+<label>AI Interest</label>
+<select name="ai" class="form-control">
+<option value="1">Interested</option>
+<option value="0">Not Interested</option>
+</select>
+
+<br>
+
+<label>Business Interest</label>
+<select name="business" class="form-control">
+<option value="1">Interested</option>
+<option value="0">Not Interested</option>
+</select>
+
+<br>
+
+<label>Design Interest</label>
+<select name="design" class="form-control">
+<option value="1">Interested</option>
+<option value="0">Not Interested</option>
+</select>
+
+<br>
+
+<label>Math Interest</label>
+<select name="math" class="form-control">
+<option value="1">Interested</option>
+<option value="0">Not Interested</option>
+</select>
+
+
+<br>
+
+<button class="btn btn-primary w-100">
+Predict Career
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- RIGHT PANEL -->
+<div class="col-md-8">
+
+<div class="card p-4">
+
+<h3>Career Recommendation System</h3>
+
+<p>
+Enter your interests on the left and the system will analyze
+your skills and recommend the best career path.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
